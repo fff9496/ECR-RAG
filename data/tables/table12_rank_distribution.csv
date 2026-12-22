@@ -1,0 +1,5 @@
+task,method,rank_1,rank_2_3,rank_4_5
+MMQA,Vanilla RAG,54.98,30.15,14.87
+MMQA,ECR-RAG,60.81,27.90,11.29
+Fact Verification,Vanilla RAG,62.70,27.10,10.20
+Fact Verification,ECR-RAG,71.00,19.68,9.32

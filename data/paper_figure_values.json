@@ -1,0 +1,170 @@
+{
+  "schema_version": "1.0",
+  "source_pdf": "Mark-ECR-RAG.pdf (source manuscript supplied by the user; not duplicated inside data/)",
+  "notes": "Only figures that print numerical values are stored here. Values in Figures 5, 7, 8 and 9 were read from the manuscript figures and cross-checked against the embedded vector text where available. They are literature transcriptions, not raw per-sample scores.",
+  "figures": [
+    {
+      "id": "Figure 5",
+      "title": "Confusion matrices of Vanilla RAG and ECR-RAG on LLaVA-NeXT",
+      "page": 17,
+      "kind": "confusion_matrix_counts",
+      "artifact": "data/figures/manuscript_png/Figure_05_confusion_matrices.png",
+      "transcription": "Visual reading of the cell labels in the embedded manuscript raster Im5.png. The four matrices/panels are also checked by row totals (1200, 600, 1200).",
+      "classes": [
+        "Support",
+        "Refute",
+        "Insufficient"
+      ],
+      "row_axis": "true label",
+      "column_axis": "predicted label",
+      "matrices": {
+        "Vanilla RAG": [
+          [
+            239,
+            60,
+            901
+          ],
+          [
+            272,
+            4,
+            324
+          ],
+          [
+            26,
+            14,
+            1160
+          ]
+        ],
+        "ECR-RAG": [
+          [
+            574,
+            36,
+            590
+          ],
+          [
+            104,
+            362,
+            134
+          ],
+          [
+            365,
+            30,
+            805
+          ]
+        ]
+      }
+    },
+    {
+      "id": "Figure 7",
+      "title": "Ablation results for ECE retrieval branches on MMQA",
+      "page": 24,
+      "kind": "bar_panels",
+      "artifact": "data/figures/manuscript_png/Figure_07_ece_branch_ablation.png",
+      "transcription": "Printed data labels read from the vector figure on page 24; decimal strings preserve the printed precision.",
+      "categories": [
+        "Global",
+        "Local",
+        "Gated"
+      ],
+      "series": [
+        {
+          "metric": "BLEU-4",
+          "unit": "score",
+          "values": [
+            "26.78",
+            "26.95",
+            "28.05"
+          ]
+        },
+        {
+          "metric": "ROUGE-L",
+          "unit": "score",
+          "values": [
+            "56.63",
+            "58.88",
+            "60.51"
+          ]
+        },
+        {
+          "metric": "CIDEr",
+          "unit": "score",
+          "values": [
+            "266.17",
+            "268.42",
+            "286.62"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Figure 8",
+      "title": "Ablation results for the two CSR mismatch penalties on Fact Verification",
+      "page": 24,
+      "kind": "line_chart",
+      "artifact": "data/figures/manuscript_png/Figure_08_csr_penalty_ablation.png",
+      "transcription": "Printed point labels read from the vector figure on page 24. Blue circles are Accuracy; orange squares are Macro-F1. The final Both point coincides with the full model in Tables 1 and 7.",
+      "categories": [
+        "No CSR",
+        "Base Rerank",
+        "Ent. only",
+        "Ctx. only",
+        "Both"
+      ],
+      "series": [
+        {
+          "metric": "Accuracy",
+          "values": [
+            "65",
+            "67",
+            "68",
+            "68",
+            "70"
+          ]
+        },
+        {
+          "metric": "Macro-F1",
+          "values": [
+            "65.93",
+            "68.01",
+            "68.43",
+            "70.76",
+            "72.35"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Figure 9",
+      "title": "Evidence support quality and answer-term coverage",
+      "page": 26,
+      "kind": "grouped_bars",
+      "artifact": "data/figures/manuscript_png/Figure_09_support_quality.png",
+      "transcription": "Printed data labels read from the vector figure on page 26. Scores are percentages.",
+      "unit": "%",
+      "categories": [
+        "Evidence-support Precision",
+        "Evidence-support Recall",
+        "Answer-term Coverage"
+      ],
+      "series": [
+        {
+          "method": "Vanilla RAG",
+          "values": [
+            "14.59",
+            "17.31",
+            "20.30"
+          ]
+        },
+        {
+          "method": "ECR-RAG",
+          "values": [
+            "22.27",
+            "28.87",
+            "34.86"
+          ]
+        }
+      ]
+    }
+  ],
+  "source_pdf_sha256": "be62cb67c8eb127611dde3173254b8c3841bf5fac9b60d5ccc324a9821a3c876"
+}

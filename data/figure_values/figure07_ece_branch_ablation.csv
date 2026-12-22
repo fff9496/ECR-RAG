@@ -1,0 +1,4 @@
+branch,bleu_4,rouge_l,cider
+Global,26.78,56.63,266.17
+Local,26.95,58.88,268.42
+Gated,28.05,60.51,286.62

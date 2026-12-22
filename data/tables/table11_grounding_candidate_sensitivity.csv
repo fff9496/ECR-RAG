@@ -1,0 +1,13 @@
+factor,setting,mmqa_cider,fact_verification_f1
+Grounding condition,Original regions,286.62,72.35
+Grounding condition,Mild perturbation (5%),282.47,71.55
+Grounding condition,Severe perturbation (15%),275.83,70.12
+Grounding condition,No local regions,266.17,69.89
+Region cap,Top-1,281.90,70.94
+Region cap,Top-2,286.62,72.35
+Grounding threshold,0.05,284.98,71.85
+Grounding threshold,0.10,286.62,72.35
+Grounding threshold,0.15,282.77,71.23
+Candidate pool size,M=3,281.35,71.62
+Candidate pool size,M=5,286.62,72.35
+Candidate pool size,M=7,287.10,72.48

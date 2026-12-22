@@ -1,0 +1,7 @@
+method,llm_mllm_backbone,evqa_all
+Region-R1,Qwen2.5-VL-3B-Instruct*,34.7
+EchoSight,LLaMA-3.1-8B,47.2
+RoRA-VLM,Vicuna-7B,20.3
+MG2-RAG,Qwen2.5-VL-7B,48.6
+Vanilla RAG,Qwen2.5-VL-7B,43.5
+ECR-RAG (Ours),Qwen2.5-VL-7B,48.3

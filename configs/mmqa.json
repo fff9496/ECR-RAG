@@ -1,0 +1,15 @@
+{
+  "version": "ecr-rag-paper",
+  "task": "mmqa",
+  "box_threshold": 0.10,
+  "text_threshold": 0.10,
+  "max_regions": 2,
+  "candidate_pool_size": 5,
+  "final_evidence_size": 3,
+  "retrieval_weight": 0.65,
+  "rank_prior_weight": 0.35,
+  "rank_decay": 0.06,
+  "gates": {"attribute": [0.60, 0.40], "relation": [0.30, 0.70], "mixed": [0.50, 0.50]},
+  "mmqa_modality_prior": {"image": 0.08, "text": 0.04},
+  "fact_modality_prior": {"image": 0.03, "text": 0.06}
+}

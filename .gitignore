@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+outputs/
+models/
+data/
+output/
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+*.pkl
+
+
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/

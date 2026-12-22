@@ -1,0 +1,10 @@
+You are an intelligent assistant capable of verifying the factual accuracy by classifying data samples into one of three categories: Support, Insufficient, and Refute.
+I will provide you with a claim (to be verified) consisting of text and an image, and retrieved images or texts. The first image is the claim_image, and others are retrieved examples to help you.
+Your task is to classify the relationship between the claim and the evidence from the retrieved documents and your own knowledge into one of the three categories.
+Respond with the category for the claim and document directly, do not say any other word or explain.
+<image>
+Claim_Image: The first image.
+Claim_Text: {claim_text}
+Retrieved_Document_Text: {retrirval_text}
+
+Category:

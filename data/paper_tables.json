@@ -1,0 +1,890 @@
+{
+  "schema_version": "1.0",
+  "source_pdf": "Mark-ECR-RAG.pdf (source manuscript supplied by the user; not duplicated inside data/)",
+  "value_encoding": "All cell values are stored as strings exactly as printed in the manuscript. Numeric strings are parsed only for verification; this preserves trailing zeros and symbols such as +, %, and check marks.",
+  "tables": [
+    {
+      "id": "Table 1",
+      "title": "Main comparison on M2RAG MMQA and Fact Verification",
+      "page": 16,
+      "caption": "Comparison of different methods on M2RAG MMQA and Fact Verification. B-N denotes BLEU-N and R-N denotes ROUGE-N.",
+      "columns": [
+        "model",
+        "method",
+        "bleu_1",
+        "bleu_2",
+        "bleu_3",
+        "bleu_4",
+        "rouge_1",
+        "rouge_2",
+        "rouge_l",
+        "cider",
+        "accuracy",
+        "f1"
+      ],
+      "rows": [
+        {
+          "model": "LLaVA-NeXT",
+          "method": "None-MRAG",
+          "bleu_1": "34.85",
+          "bleu_2": "30.00",
+          "bleu_3": "27.04",
+          "bleu_4": "24.49",
+          "rouge_1": "48.36",
+          "rouge_2": "37.00",
+          "rouge_l": "45.61",
+          "cider": "250.82",
+          "accuracy": "39",
+          "f1": "35.76"
+        },
+        {
+          "model": "LLaVA-NeXT",
+          "method": "Naive-MRAG-top3",
+          "bleu_1": "35.73",
+          "bleu_2": "30.81",
+          "bleu_3": "27.65",
+          "bleu_4": "24.90",
+          "rouge_1": "49.81",
+          "rouge_2": "37.83",
+          "rouge_l": "46.93",
+          "cider": "250.52",
+          "accuracy": "47",
+          "f1": "31.14"
+        },
+        {
+          "model": "LLaVA-NeXT",
+          "method": "Jina-Reranker-top3",
+          "bleu_1": "36.19",
+          "bleu_2": "31.37",
+          "bleu_3": "28.32",
+          "bleu_4": "25.78",
+          "rouge_1": "50.08",
+          "rouge_2": "38.37",
+          "rouge_l": "47.44",
+          "cider": "259.41",
+          "accuracy": "50",
+          "f1": "34.26"
+        },
+        {
+          "model": "LLaVA-NeXT",
+          "method": "MEG-RAG-top3",
+          "bleu_1": "37.89",
+          "bleu_2": "33.16",
+          "bleu_3": "30.21",
+          "bleu_4": "27.71",
+          "rouge_1": "52.66",
+          "rouge_2": "41.01",
+          "rouge_l": "50.22",
+          "cider": "278.43",
+          "accuracy": "55",
+          "f1": "38.25"
+        },
+        {
+          "model": "LLaVA-NeXT",
+          "method": "ECR-RAG-top3",
+          "bleu_1": "39.80",
+          "bleu_2": "34.07",
+          "bleu_3": "30.68",
+          "bleu_4": "27.78",
+          "rouge_1": "56.11",
+          "rouge_2": "42.58",
+          "rouge_l": "55.62",
+          "cider": "288.81",
+          "accuracy": "58",
+          "f1": "60.20"
+        },
+        {
+          "model": "Qwen2.5-VL",
+          "method": "None-MRAG",
+          "bleu_1": "25.41",
+          "bleu_2": "20.64",
+          "bleu_3": "17.61",
+          "bleu_4": "14.91",
+          "rouge_1": "39.30",
+          "rouge_2": "27.78",
+          "rouge_l": "34.97",
+          "cider": "105.33",
+          "accuracy": "51",
+          "f1": "50.67"
+        },
+        {
+          "model": "Qwen2.5-VL",
+          "method": "Naive-MRAG-top3",
+          "bleu_1": "30.67",
+          "bleu_2": "25.45",
+          "bleu_3": "22.14",
+          "bleu_4": "19.55",
+          "rouge_1": "45.04",
+          "rouge_2": "32.63",
+          "rouge_l": "41.42",
+          "cider": "185.94",
+          "accuracy": "60",
+          "f1": "62.26"
+        },
+        {
+          "model": "Qwen2.5-VL",
+          "method": "Jina-Reranker-top3",
+          "bleu_1": "29.89",
+          "bleu_2": "25.19",
+          "bleu_3": "22.16",
+          "bleu_4": "19.68",
+          "rouge_1": "45.41",
+          "rouge_2": "33.50",
+          "rouge_l": "41.39",
+          "cider": "174.55",
+          "accuracy": "63",
+          "f1": "65.96"
+        },
+        {
+          "model": "Qwen2.5-VL",
+          "method": "MEG-RAG-top3",
+          "bleu_1": "33.37",
+          "bleu_2": "28.11",
+          "bleu_3": "24.79",
+          "bleu_4": "22.02",
+          "rouge_1": "47.94",
+          "rouge_2": "36.03",
+          "rouge_l": "44.73",
+          "cider": "218.62",
+          "accuracy": "70",
+          "f1": "73.75"
+        },
+        {
+          "model": "Qwen2.5-VL",
+          "method": "ECR-RAG-top3",
+          "bleu_1": "34.48",
+          "bleu_2": "30.10",
+          "bleu_3": "26.21",
+          "bleu_4": "23.58",
+          "rouge_1": "50.59",
+          "rouge_2": "38.21",
+          "rouge_l": "45.58",
+          "cider": "224.06",
+          "accuracy": "71",
+          "f1": "74.61"
+        },
+        {
+          "model": "MM-RAIT-Qwen2.5-VL",
+          "method": "None-MRAG",
+          "bleu_1": "33.88",
+          "bleu_2": "27.39",
+          "bleu_3": "23.15",
+          "bleu_4": "20.20",
+          "rouge_1": "48.31",
+          "rouge_2": "30.52",
+          "rouge_l": "46.25",
+          "cider": "206.42",
+          "accuracy": "59",
+          "f1": "61.15"
+        },
+        {
+          "model": "MM-RAIT-Qwen2.5-VL",
+          "method": "Naive-MRAG-top3",
+          "bleu_1": "40.67",
+          "bleu_2": "31.39",
+          "bleu_3": "26.08",
+          "bleu_4": "23.07",
+          "rouge_1": "56.56",
+          "rouge_2": "33.37",
+          "rouge_l": "54.09",
+          "cider": "247.13",
+          "accuracy": "62",
+          "f1": "62.95"
+        },
+        {
+          "model": "MM-RAIT-Qwen2.5-VL",
+          "method": "Jina-Reranker-top3",
+          "bleu_1": "40.46",
+          "bleu_2": "31.61",
+          "bleu_3": "26.29",
+          "bleu_4": "23.41",
+          "rouge_1": "56.34",
+          "rouge_2": "34.17",
+          "rouge_l": "54.05",
+          "cider": "248.63",
+          "accuracy": "63",
+          "f1": "64.31"
+        },
+        {
+          "model": "MM-RAIT-Qwen2.5-VL",
+          "method": "MEG-RAG-top3",
+          "bleu_1": "42.95",
+          "bleu_2": "33.38",
+          "bleu_3": "27.60",
+          "bleu_4": "24.14",
+          "rouge_1": "61.24",
+          "rouge_2": "35.89",
+          "rouge_l": "57.91",
+          "cider": "264.78",
+          "accuracy": "68",
+          "f1": "69.80"
+        },
+        {
+          "model": "MM-RAIT-Qwen2.5-VL",
+          "method": "ECR-RAG-top3",
+          "bleu_1": "45.60",
+          "bleu_2": "34.95",
+          "bleu_3": "28.81",
+          "bleu_4": "28.05",
+          "rouge_1": "64.63",
+          "rouge_2": "38.67",
+          "rouge_l": "60.51",
+          "cider": "286.62",
+          "accuracy": "70",
+          "f1": "72.35"
+        }
+      ],
+      "notes": "MMQA metrics are BLEU-1..4, ROUGE-1, ROUGE-2, ROUGE-L and CIDEr; Fact Verification metrics are Accuracy and F1. Accuracy values are printed as integers."
+    },
+    {
+      "id": "Table 2",
+      "title": "Capability comparison with representative multimodal retrieval methods",
+      "page": 17,
+      "caption": "Comparison with representative multimodal retrieval methods. ✓, △, and × indicate explicit support, partial involvement, and no explicit support, respectively.",
+      "columns": [
+        "method",
+        "multi_granularity_retrieval",
+        "region_aware_processing",
+        "fact_verification"
+      ],
+      "rows": [
+        {
+          "method": "MG2-RAG",
+          "multi_granularity_retrieval": "✓",
+          "region_aware_processing": "△",
+          "fact_verification": "×"
+        },
+        {
+          "method": "Region-R1",
+          "multi_granularity_retrieval": "×",
+          "region_aware_processing": "✓",
+          "fact_verification": "×"
+        },
+        {
+          "method": "EchoSight",
+          "multi_granularity_retrieval": "×",
+          "region_aware_processing": "△",
+          "fact_verification": "×"
+        },
+        {
+          "method": "RoRA-VLM",
+          "multi_granularity_retrieval": "△",
+          "region_aware_processing": "△",
+          "fact_verification": "×"
+        },
+        {
+          "method": "ECR-RAG (Ours)",
+          "multi_granularity_retrieval": "✓",
+          "region_aware_processing": "✓",
+          "fact_verification": "✓"
+        }
+      ],
+      "notes": "Symbols are qualitative capability labels, not numerical scores."
+    },
+    {
+      "id": "Table 3",
+      "title": "E-VQA-ALL comparison",
+      "page": 18,
+      "caption": "Performance comparison of multimodal retrieval and reranking methods on E-VQA.",
+      "columns": [
+        "method",
+        "llm_mllm_backbone",
+        "evqa_all"
+      ],
+      "rows": [
+        {
+          "method": "Region-R1",
+          "llm_mllm_backbone": "Qwen2.5-VL-3B-Instruct*",
+          "evqa_all": "34.7"
+        },
+        {
+          "method": "EchoSight",
+          "llm_mllm_backbone": "LLaMA-3.1-8B",
+          "evqa_all": "47.2"
+        },
+        {
+          "method": "RoRA-VLM",
+          "llm_mllm_backbone": "Vicuna-7B",
+          "evqa_all": "20.3"
+        },
+        {
+          "method": "MG2-RAG",
+          "llm_mllm_backbone": "Qwen2.5-VL-7B",
+          "evqa_all": "48.6"
+        },
+        {
+          "method": "Vanilla RAG",
+          "llm_mllm_backbone": "Qwen2.5-VL-7B",
+          "evqa_all": "43.5"
+        },
+        {
+          "method": "ECR-RAG (Ours)",
+          "llm_mllm_backbone": "Qwen2.5-VL-7B",
+          "evqa_all": "48.3"
+        }
+      ],
+      "notes": "The asterisk on Qwen2.5-VL-3B-Instruct is reproduced as printed on page 18; no footnote text is visible in the manuscript."
+    },
+    {
+      "id": "Table 4",
+      "title": "Inference efficiency comparison",
+      "page": 18,
+      "caption": "Inference efficiency comparison between Vanilla RAG and ECR-RAG.",
+      "columns": [
+        "task",
+        "method",
+        "gen_latency_mean_ms",
+        "gen_latency_p95_ms",
+        "e2e_latency_ms",
+        "gpu_memory_gib",
+        "gpu_time_s_per_instance"
+      ],
+      "rows": [
+        {
+          "task": "MMQA",
+          "method": "Vanilla RAG",
+          "gen_latency_mean_ms": "382.94",
+          "gen_latency_p95_ms": "786.67",
+          "e2e_latency_ms": "723.34",
+          "gpu_memory_gib": "16.01",
+          "gpu_time_s_per_instance": "0.378"
+        },
+        {
+          "task": "MMQA",
+          "method": "ECR-RAG",
+          "gen_latency_mean_ms": "387.73",
+          "gen_latency_p95_ms": "804.87",
+          "e2e_latency_ms": "747.57",
+          "gpu_memory_gib": "16.01",
+          "gpu_time_s_per_instance": "0.406"
+        },
+        {
+          "task": "Fact Verification",
+          "method": "Vanilla RAG",
+          "gen_latency_mean_ms": "489.13",
+          "gen_latency_p95_ms": "616.04",
+          "e2e_latency_ms": "760.50",
+          "gpu_memory_gib": "17.04",
+          "gpu_time_s_per_instance": "0.391"
+        },
+        {
+          "task": "Fact Verification",
+          "method": "ECR-RAG",
+          "gen_latency_mean_ms": "487.84",
+          "gen_latency_p95_ms": "627.97",
+          "e2e_latency_ms": "778.42",
+          "gpu_memory_gib": "17.04",
+          "gpu_time_s_per_instance": "0.398"
+        }
+      ],
+      "notes": "Generation latency is printed as Mean / P95. Latency columns are milliseconds, memory is GiB, and GPU time is seconds per instance."
+    },
+    {
+      "id": "Table 5",
+      "title": "Statistical reliability compared with Vanilla RAG",
+      "page": 19,
+      "caption": "Statistical reliability of ECR-RAG compared with Vanilla RAG.",
+      "columns": [
+        "metric",
+        "vanilla_rag",
+        "ecr_rag",
+        "ci_low",
+        "ci_high",
+        "p_value"
+      ],
+      "rows": [
+        {
+          "metric": "MMQA CIDEr",
+          "vanilla_rag": "247.13",
+          "ecr_rag": "286.62",
+          "ci_low": "28.42",
+          "ci_high": "50.17",
+          "p_value": "0.037"
+        },
+        {
+          "metric": "Fact Verification Acc",
+          "vanilla_rag": "62",
+          "ecr_rag": "70",
+          "ci_low": "4.65",
+          "ci_high": "10.34",
+          "p_value": "0.028"
+        },
+        {
+          "metric": "Fact Verification F1",
+          "vanilla_rag": "62.95",
+          "ecr_rag": "72.35",
+          "ci_low": "6.12",
+          "ci_high": "12.98",
+          "p_value": "0.021"
+        }
+      ],
+      "notes": "Paired 95% confidence intervals for the ECR-RAG minus Vanilla RAG difference. Body text on page 19 states 10,000 paired bootstrap resamples over 3,000 matched instances; Section 4.1 also describes paired permutation p-values."
+    },
+    {
+      "id": "Table 6",
+      "title": "Class-wise correct predictions",
+      "page": 19,
+      "caption": "Class-wise correct predictions of the Vanilla RAG and ECR-RAG.",
+      "columns": [
+        "class",
+        "samples",
+        "vanilla_rag",
+        "ecr_rag",
+        "improvement"
+      ],
+      "rows": [
+        {
+          "class": "Support",
+          "samples": "1200",
+          "vanilla_rag": "721",
+          "ecr_rag": "803",
+          "improvement": "+82"
+        },
+        {
+          "class": "Refute",
+          "samples": "600",
+          "vanilla_rag": "521",
+          "ecr_rag": "573",
+          "improvement": "+52"
+        },
+        {
+          "class": "Insufficient",
+          "samples": "1200",
+          "vanilla_rag": "622",
+          "ecr_rag": "711",
+          "improvement": "+89"
+        },
+        {
+          "class": "Total",
+          "samples": "3000",
+          "vanilla_rag": "1864",
+          "ecr_rag": "2087",
+          "improvement": "+223"
+        }
+      ],
+      "notes": "The caption does not name a backbone. Totals reproduce the rounded Fact Verification accuracies 62 (Vanilla) and 70 (ECR-RAG) associated with MM-RAIT-Qwen2.5-VL in Tables 1 and 5."
+    },
+    {
+      "id": "Table 7",
+      "title": "Ablation experiments on MMQA and Fact Verification",
+      "page": 21,
+      "caption": "Ablation experiments on MMQA and Fact Verification.",
+      "columns": [
+        "model",
+        "variant",
+        "bleu_1",
+        "bleu_2",
+        "bleu_3",
+        "bleu_4",
+        "rouge_1",
+        "rouge_2",
+        "rouge_l",
+        "cider",
+        "accuracy",
+        "f1"
+      ],
+      "rows": [
+        {
+          "model": "Qwen2.5-VL",
+          "variant": "w/o ECE",
+          "bleu_1": "30.50",
+          "bleu_2": "26.02",
+          "bleu_3": "22.86",
+          "bleu_4": "20.27",
+          "rouge_1": "46.07",
+          "rouge_2": "33.87",
+          "rouge_l": "41.08",
+          "cider": "189.30",
+          "accuracy": "69",
+          "f1": "72.70"
+        },
+        {
+          "model": "Qwen2.5-VL",
+          "variant": "w/o CSR",
+          "bleu_1": "33.10",
+          "bleu_2": "29.44",
+          "bleu_3": "25.30",
+          "bleu_4": "21.76",
+          "rouge_1": "48.63",
+          "rouge_2": "37.03",
+          "rouge_l": "43.04",
+          "cider": "216.97",
+          "accuracy": "67",
+          "f1": "68.87"
+        },
+        {
+          "model": "Qwen2.5-VL",
+          "variant": "Full ECR-RAG",
+          "bleu_1": "34.48",
+          "bleu_2": "30.10",
+          "bleu_3": "26.21",
+          "bleu_4": "23.58",
+          "rouge_1": "50.59",
+          "rouge_2": "38.21",
+          "rouge_l": "45.58",
+          "cider": "224.06",
+          "accuracy": "71",
+          "f1": "74.61"
+        },
+        {
+          "model": "MM-RAIT-Qwen2.5-VL",
+          "variant": "w/o QEA",
+          "bleu_1": "42.33",
+          "bleu_2": "33.46",
+          "bleu_3": "27.62",
+          "bleu_4": "26.29",
+          "rouge_1": "60.15",
+          "rouge_2": "35.67",
+          "rouge_l": "57.41",
+          "cider": "272.81",
+          "accuracy": "68",
+          "f1": "70.08"
+        },
+        {
+          "model": "MM-RAIT-Qwen2.5-VL",
+          "variant": "w/o LGF",
+          "bleu_1": "43.24",
+          "bleu_2": "34.10",
+          "bleu_3": "28.13",
+          "bleu_4": "27.15",
+          "rouge_1": "61.45",
+          "rouge_2": "36.55",
+          "rouge_l": "58.79",
+          "cider": "278.55",
+          "accuracy": "69",
+          "f1": "71.27"
+        },
+        {
+          "model": "MM-RAIT-Qwen2.5-VL",
+          "variant": "Grounding-aware Retrieval",
+          "bleu_1": "41.34",
+          "bleu_2": "33.05",
+          "bleu_3": "26.87",
+          "bleu_4": "26.03",
+          "rouge_1": "59.01",
+          "rouge_2": "34.98",
+          "rouge_l": "56.95",
+          "cider": "267.81",
+          "accuracy": "68",
+          "f1": "70.23"
+        },
+        {
+          "model": "MM-RAIT-Qwen2.5-VL",
+          "variant": "w/o ECE",
+          "bleu_1": "40.40",
+          "bleu_2": "32.59",
+          "bleu_3": "26.38",
+          "bleu_4": "25.62",
+          "rouge_1": "58.31",
+          "rouge_2": "34.32",
+          "rouge_l": "56.27",
+          "cider": "261.46",
+          "accuracy": "68",
+          "f1": "69.60"
+        },
+        {
+          "model": "MM-RAIT-Qwen2.5-VL",
+          "variant": "w/o CSR",
+          "bleu_1": "44.65",
+          "bleu_2": "34.50",
+          "bleu_3": "28.49",
+          "bleu_4": "26.75",
+          "rouge_1": "62.53",
+          "rouge_2": "36.22",
+          "rouge_l": "58.41",
+          "cider": "275.67",
+          "accuracy": "65",
+          "f1": "65.93"
+        },
+        {
+          "model": "MM-RAIT-Qwen2.5-VL",
+          "variant": "Full ECR-RAG",
+          "bleu_1": "45.60",
+          "bleu_2": "34.95",
+          "bleu_3": "28.81",
+          "bleu_4": "28.05",
+          "rouge_1": "64.63",
+          "rouge_2": "38.67",
+          "rouge_l": "60.51",
+          "cider": "286.62",
+          "accuracy": "70",
+          "f1": "72.35"
+        }
+      ],
+      "notes": "w/o = without. The Grounding-aware Retrieval variant is listed only for MM-RAIT-Qwen2.5-VL."
+    },
+    {
+      "id": "Table 8",
+      "title": "Top-K evidence number sensitivity",
+      "page": 22,
+      "caption": "Top-K evidence number sensitivity analysis.",
+      "columns": [
+        "top_k",
+        "bleu_4",
+        "rouge_l",
+        "cider",
+        "accuracy",
+        "f1"
+      ],
+      "rows": [
+        {
+          "top_k": "1",
+          "bleu_4": "26.39",
+          "rouge_l": "57.17",
+          "cider": "271.93",
+          "accuracy": "67",
+          "f1": "71.93"
+        },
+        {
+          "top_k": "3",
+          "bleu_4": "28.05",
+          "rouge_l": "60.51",
+          "cider": "286.62",
+          "accuracy": "70",
+          "f1": "72.35"
+        },
+        {
+          "top_k": "5",
+          "bleu_4": "28.94",
+          "rouge_l": "62.90",
+          "cider": "297.98",
+          "accuracy": "70",
+          "f1": "72.41"
+        }
+      ],
+      "notes": "K=3 is the fixed main-experiment budget."
+    },
+    {
+      "id": "Table 9",
+      "title": "Sensitivity to local/global gating and rank-prior weights",
+      "page": 22,
+      "caption": "Sensitivity analysis of local/global gating and rank-prior weights.",
+      "columns": [
+        "component",
+        "setting",
+        "mmqa_cider",
+        "fact_verification_f1"
+      ],
+      "rows": [
+        {
+          "component": "Gate",
+          "setting": "0.50/0.50, 0.20/0.80, 0.40/0.60",
+          "mmqa_cider": "282.94",
+          "fact_verification_f1": "71.62"
+        },
+        {
+          "component": "Gate",
+          "setting": "0.60/0.40, 0.30/0.70, 0.50/0.50",
+          "mmqa_cider": "286.62",
+          "fact_verification_f1": "72.35"
+        },
+        {
+          "component": "Gate",
+          "setting": "0.70/0.30, 0.40/0.60, 0.60/0.40",
+          "mmqa_cider": "283.81",
+          "fact_verification_f1": "71.78"
+        },
+        {
+          "component": "Rank prior",
+          "setting": "0.55/0.45",
+          "mmqa_cider": "284.73",
+          "fact_verification_f1": "71.91"
+        },
+        {
+          "component": "Rank prior",
+          "setting": "0.65/0.35",
+          "mmqa_cider": "286.62",
+          "fact_verification_f1": "72.35"
+        },
+        {
+          "component": "Rank prior",
+          "setting": "0.75/0.25",
+          "mmqa_cider": "285.14",
+          "fact_verification_f1": "72.02"
+        }
+      ],
+      "notes": "Gate triplets give local/global weights for attribute/counting, relation/verification, and other questions, in that order. Rank-prior pairs give normalized-VISTA weight / rank-prior weight."
+    },
+    {
+      "id": "Table 10",
+      "title": "Retrieval quality analysis",
+      "page": 23,
+      "caption": "Retrieval quality analysis using standard retrieval metrics.",
+      "columns": [
+        "task",
+        "method",
+        "r_at_1",
+        "r_at_3",
+        "r_at_5",
+        "mrr"
+      ],
+      "rows": [
+        {
+          "task": "MMQA",
+          "method": "Vanilla RAG",
+          "r_at_1": "17.87",
+          "r_at_3": "27.67",
+          "r_at_5": "32.50",
+          "mrr": "22.86"
+        },
+        {
+          "task": "MMQA",
+          "method": "ECR-RAG",
+          "r_at_1": "19.03",
+          "r_at_3": "30.80",
+          "r_at_5": "34.72",
+          "mrr": "24.17"
+        },
+        {
+          "task": "Fact Verification",
+          "method": "Vanilla RAG",
+          "r_at_1": "20.27",
+          "r_at_3": "29.03",
+          "r_at_5": "32.33",
+          "mrr": "24.74"
+        },
+        {
+          "task": "Fact Verification",
+          "method": "ECR-RAG",
+          "r_at_1": "25.00",
+          "r_at_3": "31.93",
+          "r_at_5": "35.21",
+          "mrr": "28.33"
+        }
+      ],
+      "notes": "R@K = Recall at K; MRR = mean reciprocal rank. Values are reproduced without adding units that are not printed in the table."
+    },
+    {
+      "id": "Table 11",
+      "title": "Grounding-related settings and candidate-pool sensitivity",
+      "page": 25,
+      "caption": "Sensitivity analysis of grounding-related settings and candidate pool size on M2RAG.",
+      "columns": [
+        "factor",
+        "setting",
+        "mmqa_cider",
+        "fact_verification_f1"
+      ],
+      "rows": [
+        {
+          "factor": "Grounding condition",
+          "setting": "Original regions",
+          "mmqa_cider": "286.62",
+          "fact_verification_f1": "72.35"
+        },
+        {
+          "factor": "Grounding condition",
+          "setting": "Mild perturbation (5%)",
+          "mmqa_cider": "282.47",
+          "fact_verification_f1": "71.55"
+        },
+        {
+          "factor": "Grounding condition",
+          "setting": "Severe perturbation (15%)",
+          "mmqa_cider": "275.83",
+          "fact_verification_f1": "70.12"
+        },
+        {
+          "factor": "Grounding condition",
+          "setting": "No local regions",
+          "mmqa_cider": "266.17",
+          "fact_verification_f1": "69.89"
+        },
+        {
+          "factor": "Region cap",
+          "setting": "Top-1",
+          "mmqa_cider": "281.90",
+          "fact_verification_f1": "70.94"
+        },
+        {
+          "factor": "Region cap",
+          "setting": "Top-2",
+          "mmqa_cider": "286.62",
+          "fact_verification_f1": "72.35"
+        },
+        {
+          "factor": "Grounding threshold",
+          "setting": "0.05",
+          "mmqa_cider": "284.98",
+          "fact_verification_f1": "71.85"
+        },
+        {
+          "factor": "Grounding threshold",
+          "setting": "0.10",
+          "mmqa_cider": "286.62",
+          "fact_verification_f1": "72.35"
+        },
+        {
+          "factor": "Grounding threshold",
+          "setting": "0.15",
+          "mmqa_cider": "282.77",
+          "fact_verification_f1": "71.23"
+        },
+        {
+          "factor": "Candidate pool size",
+          "setting": "M=3",
+          "mmqa_cider": "281.35",
+          "fact_verification_f1": "71.62"
+        },
+        {
+          "factor": "Candidate pool size",
+          "setting": "M=5",
+          "mmqa_cider": "286.62",
+          "fact_verification_f1": "72.35"
+        },
+        {
+          "factor": "Candidate pool size",
+          "setting": "M=7",
+          "mmqa_cider": "287.10",
+          "fact_verification_f1": "72.48"
+        }
+      ],
+      "notes": "MMQA CIDEr and Fact Verification F1 under perturbed grounding, region caps, grounding thresholds, and candidate pool size M."
+    },
+    {
+      "id": "Table 12",
+      "title": "Rank distribution of the first relevant evidence item among Top-5 hits",
+      "page": 26,
+      "caption": "Rank distribution of the first relevant evidence item among Top-5 hits (%).",
+      "columns": [
+        "task",
+        "method",
+        "rank_1",
+        "rank_2_3",
+        "rank_4_5"
+      ],
+      "rows": [
+        {
+          "task": "MMQA",
+          "method": "Vanilla RAG",
+          "rank_1": "54.98",
+          "rank_2_3": "30.15",
+          "rank_4_5": "14.87"
+        },
+        {
+          "task": "MMQA",
+          "method": "ECR-RAG",
+          "rank_1": "60.81",
+          "rank_2_3": "27.90",
+          "rank_4_5": "11.29"
+        },
+        {
+          "task": "Fact Verification",
+          "method": "Vanilla RAG",
+          "rank_1": "62.70",
+          "rank_2_3": "27.10",
+          "rank_4_5": "10.20"
+        },
+        {
+          "task": "Fact Verification",
+          "method": "ECR-RAG",
+          "rank_1": "71.00",
+          "rank_2_3": "19.68",
+          "rank_4_5": "9.32"
+        }
+      ],
+      "notes": "Each row partitions Top-5 hits with a first relevant result into three rank bands; percentages sum to 100.00 within rounding."
+    }
+  ],
+  "source_pdf_sha256": "be62cb67c8eb127611dde3173254b8c3841bf5fac9b60d5ccc324a9821a3c876"
+}

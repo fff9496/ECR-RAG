@@ -1,0 +1,4 @@
+metric,vanilla_rag,ecr_rag,ci_low,ci_high,p_value
+MMQA CIDEr,247.13,286.62,28.42,50.17,0.037
+Fact Verification Acc,62,70,4.65,10.34,0.028
+Fact Verification F1,62.95,72.35,6.12,12.98,0.021

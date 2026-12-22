@@ -1,0 +1,6 @@
+method,multi_granularity_retrieval,region_aware_processing,fact_verification
+MG2-RAG,✓,△,×
+Region-R1,×,✓,×
+EchoSight,×,△,×
+RoRA-VLM,△,△,×
+ECR-RAG (Ours),✓,✓,✓

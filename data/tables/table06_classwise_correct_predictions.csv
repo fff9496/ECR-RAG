@@ -1,0 +1,5 @@
+class,samples,vanilla_rag,ecr_rag,improvement
+Support,1200,721,803,+82
+Refute,600,521,573,+52
+Insufficient,1200,622,711,+89
+Total,3000,1864,2087,+223

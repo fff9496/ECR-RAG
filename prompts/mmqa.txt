@@ -1,0 +1,10 @@
+You are an intelligent assistant capable of answering complex questions using both visual and textual data.
+I will provide you with a question and several retrieved images or texts to assist you.
+Your task is to carefully analyze the question and retrieved information to provide a detailed, well-structured, and contextually accurate answer in the form of a complete sentence.
+Write a detailed and accurate answer directly, do not include additional context, or unrelated details in your response.
+<image>
+Question: {question}
+Retrieved_Image_Caption: {retrirval_image_caption}
+Retrieved_Text: {retrirval_text}
+
+Answer:

@@ -1,0 +1,171 @@
+{
+  "schema_version": "1.0",
+  "source_pdf": "Mark-ECR-RAG.pdf (source manuscript supplied by the user; not duplicated inside data/)",
+  "source_pdf_sha256": "be62cb67c8eb127611dde3173254b8c3841bf5fac9b60d5ccc324a9821a3c876",
+  "extraction_notes": "Figures 1–6 and 10 are the original embedded PNG objects in reading order. Figures 7–9 are vector graphics in the PDF and were rasterized from their manuscript pages with poppler at 185 dpi, then cropped to exclude captions. No generated or redrawn images are included; these ten PNGs are the manuscript's own figures.",
+  "figures": [
+    {
+      "id": "Figure 1",
+      "title": "Comparison between a traditional mRAG pipeline and ECR-RAG",
+      "page": 3,
+      "path": "data/figures/manuscript_png/Figure_01_vanilla_vs_ecr_rag.png",
+      "source_kind": "embedded_png_from_pdf",
+      "width": 1215,
+      "height": 570,
+      "bytes": 387150,
+      "sha256": "f00cbba68e9ee44492a4fcf6e6871a556628e04c8db0f8387941ed641ee4e671",
+      "pdf_image_object": "Im1.png",
+      "pixel_identity": "Original embedded PNG bytes copied without re-encoding."
+    },
+    {
+      "id": "Figure 2",
+      "title": "Overall framework of ECR-RAG",
+      "page": 7,
+      "path": "data/figures/manuscript_png/Figure_02_overall_framework.png",
+      "source_kind": "embedded_png_from_pdf",
+      "width": 1131,
+      "height": 802,
+      "bytes": 396073,
+      "sha256": "ed427bc26f1ee18f24be4bfd8aa061ba2026abfb743371906c6b4a3b26a8efa7",
+      "pdf_image_object": "Im2.png",
+      "pixel_identity": "Original embedded PNG bytes copied without re-encoding."
+    },
+    {
+      "id": "Figure 3",
+      "title": "CSR reranking of mismatched evidence for window-frame color on Nassau Hall",
+      "page": 13,
+      "path": "data/figures/manuscript_png/Figure_03_csr_mismatched_evidence.png",
+      "source_kind": "embedded_png_from_pdf",
+      "width": 1440,
+      "height": 945,
+      "bytes": 520690,
+      "sha256": "c1f008f4279112878794a4809ddc36578b418ffd2b1a7a1ee2d98c35d64d47fd",
+      "pdf_image_object": "Im3.png",
+      "pixel_identity": "Original embedded PNG bytes copied without re-encoding."
+    },
+    {
+      "id": "Figure 4",
+      "title": "ECR-RAG prompts for MMQA and Fact Verification",
+      "page": 16,
+      "path": "data/figures/manuscript_png/Figure_04_prompts.png",
+      "source_kind": "embedded_png_from_pdf",
+      "width": 1284,
+      "height": 558,
+      "bytes": 107643,
+      "sha256": "ed8b499f71682549a00e6ddf91fa76e2a4b77e0d85babba2483ed06f6b126980",
+      "pdf_image_object": "Im4.png",
+      "pixel_identity": "Original embedded PNG bytes copied without re-encoding."
+    },
+    {
+      "id": "Figure 5",
+      "title": "Confusion matrices of Vanilla RAG and ECR-RAG on LLaVA-NeXT",
+      "page": 17,
+      "path": "data/figures/manuscript_png/Figure_05_confusion_matrices.png",
+      "source_kind": "embedded_png_from_pdf",
+      "width": 1132,
+      "height": 493,
+      "bytes": 73731,
+      "sha256": "e25cb0013141b5bd9a08269087d9bcd258a2912ab9dc7a8f7621eabe9064dda3",
+      "pdf_image_object": "Im5.png",
+      "pixel_identity": "Original embedded PNG bytes copied without re-encoding."
+    },
+    {
+      "id": "Figure 6",
+      "title": "Qualitative analysis results in different task scenarios",
+      "page": 20,
+      "path": "data/figures/manuscript_png/Figure_06_qualitative_analysis.png",
+      "source_kind": "embedded_png_from_pdf",
+      "width": 1614,
+      "height": 1099,
+      "bytes": 1119171,
+      "sha256": "c83dcc64b2e316cb7343ae1c946b811e37ddeb07f2ba144fb7cb75cfc9092d8e",
+      "pdf_image_object": "Im6.png",
+      "pixel_identity": "Original embedded PNG bytes copied without re-encoding."
+    },
+    {
+      "id": "Figure 7",
+      "title": "Ablation results for ECE retrieval branches on MMQA",
+      "page": 24,
+      "path": "data/figures/manuscript_png/Figure_07_ece_branch_ablation.png",
+      "source_kind": "vector_graphics_cropped_from_page_render",
+      "width": 876,
+      "height": 329,
+      "bytes": 41106,
+      "sha256": "aaa01a0d86290df66cc20c78120ba5fa495eed73e56fa5ddad13f92fdb810b1b",
+      "renderer": "poppler via document_render",
+      "render_dpi": 185,
+      "page_render_pixels": [
+        1573,
+        2035
+      ],
+      "crop_box_xyxy": [
+        341,
+        333,
+        1217,
+        662
+      ],
+      "pixel_identity": "Rasterized from the manuscript's vector figure; 12 px white padding around measured ink bounds; caption excluded."
+    },
+    {
+      "id": "Figure 8",
+      "title": "Ablation results for the two CSR mismatch penalties on Fact Verification",
+      "page": 24,
+      "path": "data/figures/manuscript_png/Figure_08_csr_penalty_ablation.png",
+      "source_kind": "vector_graphics_cropped_from_page_render",
+      "width": 864,
+      "height": 517,
+      "bytes": 43972,
+      "sha256": "d12513324df2a7e9e7ff0fbcce29e54be80fcf35f0b4d749b924d1cf32aa9e39",
+      "renderer": "poppler via document_render",
+      "render_dpi": 185,
+      "page_render_pixels": [
+        1573,
+        2035
+      ],
+      "crop_box_xyxy": [
+        349,
+        888,
+        1213,
+        1405
+      ],
+      "pixel_identity": "Rasterized from the manuscript's vector figure; 12 px white padding around measured ink bounds; caption excluded."
+    },
+    {
+      "id": "Figure 9",
+      "title": "Evidence support quality and answer-term coverage",
+      "page": 26,
+      "path": "data/figures/manuscript_png/Figure_09_support_quality.png",
+      "source_kind": "vector_graphics_cropped_from_page_render",
+      "width": 826,
+      "height": 445,
+      "bytes": 42698,
+      "sha256": "74ef2190e9f38ce2884c0381d98b610731f37e4588d2e93d6889367564810e45",
+      "renderer": "poppler via document_render",
+      "render_dpi": 185,
+      "page_render_pixels": [
+        1573,
+        2035
+      ],
+      "crop_box_xyxy": [
+        370,
+        613,
+        1196,
+        1058
+      ],
+      "pixel_identity": "Rasterized from the manuscript's vector figure; 12 px white padding around measured ink bounds; caption excluded."
+    },
+    {
+      "id": "Figure 10",
+      "title": "Representative failure cases of ECR-RAG",
+      "page": 27,
+      "path": "data/figures/manuscript_png/Figure_10_failure_cases.png",
+      "source_kind": "embedded_png_from_pdf",
+      "width": 1633,
+      "height": 990,
+      "bytes": 664424,
+      "sha256": "d79e4859ef174b0ea9cfed17c86e1d4e8a407bfafaa11ae98a764ac2cb1f77db",
+      "pdf_image_object": "Im10.png",
+      "pixel_identity": "Original embedded PNG bytes copied without re-encoding."
+    }
+  ]
+}

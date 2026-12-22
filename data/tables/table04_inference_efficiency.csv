@@ -1,0 +1,5 @@
+task,method,gen_latency_mean_ms,gen_latency_p95_ms,e2e_latency_ms,gpu_memory_gib,gpu_time_s_per_instance
+MMQA,Vanilla RAG,382.94,786.67,723.34,16.01,0.378
+MMQA,ECR-RAG,387.73,804.87,747.57,16.01,0.406
+Fact Verification,Vanilla RAG,489.13,616.04,760.50,17.04,0.391
+Fact Verification,ECR-RAG,487.84,627.97,778.42,17.04,0.398

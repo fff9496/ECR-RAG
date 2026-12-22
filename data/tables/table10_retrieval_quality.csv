@@ -1,0 +1,5 @@
+task,method,r_at_1,r_at_3,r_at_5,mrr
+MMQA,Vanilla RAG,17.87,27.67,32.50,22.86
+MMQA,ECR-RAG,19.03,30.80,34.72,24.17
+Fact Verification,Vanilla RAG,20.27,29.03,32.33,24.74
+Fact Verification,ECR-RAG,25.00,31.93,35.21,28.33

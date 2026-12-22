@@ -1,0 +1,158 @@
+{
+  "schema_version": "1.0",
+  "paper": {
+    "title": "ECR-RAG: Entity-Conditioned Multimodal RAG with Evidence Discrimination",
+    "source_document": "Mark-ECR-RAG.pdf (source manuscript supplied by the user; not duplicated inside data/)",
+    "source_pdf_sha256": "be62cb67c8eb127611dde3173254b8c3841bf5fac9b60d5ccc324a9821a3c876",
+    "pages": 32
+  },
+  "data_kind": "Manuscript-extracted protocol metadata and aggregate results. Raw benchmark records, original images from M2RAG/E-VQA, model weights, and per-instance predictions are not included.",
+  "benchmarks": {
+    "M2RAG": {
+      "role": "Main benchmark for MMQA and Fact Verification",
+      "mmqa": {
+        "task": "Cross-modal question answering and reasoning over retrieved evidence",
+        "official_split": "test",
+        "reported_samples": 3000,
+        "metrics": [
+          "BLEU-1",
+          "BLEU-2",
+          "BLEU-3",
+          "BLEU-4",
+          "ROUGE-1",
+          "ROUGE-2",
+          "ROUGE-L",
+          "CIDEr"
+        ]
+      },
+      "fact_verification": {
+        "task": "Classify a claim as Support, Insufficient, or Refute using retrieved evidence",
+        "labels": [
+          "Support",
+          "Refute",
+          "Insufficient"
+        ],
+        "reported_samples": 3000,
+        "split_note": "The manuscript describes the officially provided test collection; the existing inference code prepares val_data.jsonl and its README calls it the 3,000-example validation set.",
+        "metrics": [
+          "Accuracy",
+          "F1"
+        ]
+      }
+    },
+    "Encyclopedic-VQA": {
+      "role": "Cross-dataset evaluation on E-VQA-ALL",
+      "split": "official test set",
+      "questions": 5750,
+      "question_types": [
+        "single-hop",
+        "two-hop"
+      ],
+      "metric": "Accuracy: generated answers judged semantically equivalent to references by a BERT-based Equivalence Model (BEM)"
+    }
+  },
+  "backbones": {
+    "main_evaluation": [
+      "LLaVA-NeXT",
+      "Qwen2.5-VL",
+      "MM-RAIT-Qwen2.5-VL"
+    ],
+    "evqa_main_model": "Qwen2.5-VL-7B",
+    "notes": "The manuscript text mentions LLaVA-NeXT-7B and Qwen2.5-VL-7B as 7B backbones. ECR-RAG itself adds no training stage; the MLLM, retriever, and grounding model remain frozen."
+  },
+  "baselines": {
+    "M2RAG": [
+      "None-MRAG",
+      "Naive-MRAG-top3",
+      "Jina-Reranker-top3",
+      "MEG-RAG-top3",
+      "ECR-RAG-top3"
+    ],
+    "E-VQA": [
+      "Region-R1",
+      "EchoSight",
+      "RoRA-VLM",
+      "MG2-RAG",
+      "Vanilla RAG",
+      "ECR-RAG (Ours)"
+    ]
+  },
+  "evaluation": {
+    "generation_decoding": "greedy",
+    "max_generation_tokens": {
+      "mmqa": 64,
+      "fact_verification": 4
+    },
+    "statistics": {
+      "paired_bootstrap_iterations": 10000,
+      "matched_instances": 3000,
+      "confidence_interval": "95% paired bootstrap for ECR-RAG minus Vanilla RAG differences",
+      "significance_test": "paired permutation-test p-values reported in Table 5"
+    }
+  },
+  "implementation": {
+    "retriever": "official VISTA checkpoint (Visualized-BGE)",
+    "grounder": "Grounding DINO, open-vocabulary, conditioned on entity phrases from QEA",
+    "region_budget_Kg": 2,
+    "box_threshold": 0.1,
+    "text_threshold": 0.1,
+    "entity_candidate_deduplication": {
+      "mmqa": "retains the first candidate",
+      "fact_verification": "retains up to four candidates"
+    },
+    "gates_local_global": {
+      "attribute_counting": [
+        0.6,
+        0.4
+      ],
+      "relation_verification": [
+        0.3,
+        0.7
+      ],
+      "other": [
+        0.5,
+        0.5
+      ]
+    },
+    "csr": {
+      "retrieval_weight_eta": 0.65,
+      "rank_prior_weight": 0.35,
+      "rank_decay_gamma": 0.06
+    },
+    "modality_priors_image_text": {
+      "mmqa": {
+        "image": 0.08,
+        "text": 0.04
+      },
+      "fact_verification": {
+        "image": 0.03,
+        "text": 0.06
+      }
+    },
+    "candidate_pool_M": 5,
+    "final_evidence_K": 3,
+    "hyperparameter_selection": "selected on the validation set and fixed during testing; all methods share prompts, original visual inputs, and evidence budgets",
+    "training": "none for ECR-RAG modules; VISTA, Grounding DINO, and the generation model are frozen"
+  },
+  "external_resources": {
+    "M2RAG": {
+      "repository": "https://github.com/NEUIR/M2RAG",
+      "dataset": "https://huggingface.co/datasets/whalezzz/M2RAG"
+    },
+    "VISTA": {
+      "weights": "https://huggingface.co/BAAI/bge-visualized",
+      "implementation": "https://github.com/FlagOpen/FlagEmbedding/tree/master/research/visual_bge"
+    },
+    "Grounding_DINO": "https://huggingface.co/IDEA-Research/grounding-dino-tiny",
+    "MM_RAIT_Qwen2_5_VL": "https://huggingface.co/whalezzz/MM-RAIT-Qwen2.5-VL",
+    "note": "These upstream resources are listed for a real-model rerun; they are not bundled or downloaded by the lightweight replay commands."
+  },
+  "figure_examples_in_scope": {
+    "qualitative_figures": [
+      "Figure 3",
+      "Figure 6",
+      "Figure 10"
+    ],
+    "note": "The manuscript includes selected illustrative examples as images. Original M2RAG/E-VQA records and the complete candidate evidence sets behind the figures are not published in the PDF."
+  }
+}
