@@ -54,7 +54,7 @@ data/m2rag/
 
 ## Models and external resources
 
-The complete pipeline depends on the following public resources. Model weights are not included in this repository; download them from their original providers.
+The complete experimental pipeline depends on the following public resources. Please download them from their original providers.
 
 ### Grounding DINO
 
