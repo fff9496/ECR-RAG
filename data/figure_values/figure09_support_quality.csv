@@ -1,4 +1,0 @@
-metric,vanilla_rag,ecr_rag
-Evidence-support Precision,14.59,22.27
-Evidence-support Recall,17.31,28.87
-Answer-term Coverage,20.30,34.86

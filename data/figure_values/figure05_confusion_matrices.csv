@@ -1,7 +1,0 @@
-method,true_class,predicted_support,predicted_refute,predicted_insufficient
-Vanilla RAG,Support,239,60,901
-Vanilla RAG,Refute,272,4,324
-Vanilla RAG,Insufficient,26,14,1160
-ECR-RAG,Support,574,36,590
-ECR-RAG,Refute,104,362,134
-ECR-RAG,Insufficient,365,30,805
